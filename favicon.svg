@@ -1,11 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect x="2" y="2" width="60" height="60" rx="4" fill="#466e48"/>
-  <line x1="27" y1="21" x2="37" y2="21" stroke="#fffaf5" stroke-width="3"/>
-  <line x1="27" y1="43" x2="37" y2="43" stroke="#eecac1" stroke-width="3"/>
-  <line x1="21" y1="27" x2="21" y2="37" stroke="#fffaf5" stroke-width="3"/>
-  <line x1="43" y1="27" x2="43" y2="37" stroke="#fffaf5" stroke-width="3"/>
-  <rect x="13" y="13" width="16" height="16" rx="1.5" fill="#fffaf5"/>
-  <rect x="35" y="13" width="16" height="16" rx="1.5" fill="#fffaf5"/>
-  <rect x="13" y="35" width="16" height="16" rx="1.5" fill="#eecac1"/>
-  <rect x="35" y="35" width="16" height="16" rx="1.5" fill="#fffaf5"/>
+  <rect x="2" y="2" width="60" height="60" rx="6" fill="#fffaf5" stroke="#466e48" stroke-width="4"/>
+  <polygon points="32,12 52,22 32,32 12,22" fill="#466e48"/>
+  <polygon points="12,31 32,41 52,31 52,37 32,47 12,37" fill="#c96f5b"/>
+  <polygon points="12,42 32,52 52,42 52,47 32,57 12,47" fill="#232e24"/>
 </svg>
